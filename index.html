@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dishari Paul — Portfolio</title>
+  <meta name="description" content="Portfolio of Dishari Paul — Computer Science student, aspiring web developer, and creative coder.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Particle canvas background -->
+  <canvas id="particles"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <a href="#home"><img src="./logo_new.png" alt="Dishari Logo"></a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content reveal">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">
+        <span class="gradient-text">Dishari Paul</span>
+      </h1>
+      <p class="hero-tagline">Computer Science Student &amp; Aspiring Web Developer</p>
+      <p class="hero-description">I build clean, simple, and responsive web projects while learning modern technologies step by step.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+      <div class="orbit-ring ring-3"></div>
+      <div class="hero-glow"></div>
+    </div>
+
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="section-header reveal">
+      <span class="section-label">01 — About</span>
+      <h2 class="section-title">Who is <span class="gradient-text">Dishari</span>?</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a second-year Computer Science Engineering student with a growing interest in web development and software engineering. I enjoy building simple, user-friendly web projects and learning new technologies.</p>
+        <p>Currently, I'm learning HTML, CSS, JavaScript, Python, and C++, and I believe in learning by doing — through hands-on projects.</p>
+        <div class="about-tags">
+          <span class="tag">🎓 2nd Year CSE</span>
+          <span class="tag">💻 Web Developer</span>
+          <span class="tag">🚀 Internship Seeker</span>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <h3 class="stat-number" data-count="6">0</h3>
+          <p class="stat-label">Projects Built</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number" data-count="5">0</h3>
+          <p class="stat-label">Technologies</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number" data-count="2">0</h3>
+          <p class="stat-label">Years Learning</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills" id="skills">
+    <div class="section-header reveal">
+      <span class="section-label">02 — Skills</span>
+      <h2 class="section-title">My <span class="gradient-text">Toolkit</span></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal" style="--delay: 0s">
+        <div class="skill-icon">💻</div>
+        <h3>Programming</h3>
+        <p>C, C++, Python</p>
+
+      </div>
+      <div class="skill-card reveal" style="--delay: 0.1s">
+        <div class="skill-icon">🌐</div>
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript</p>
+
+      </div>
+      <div class="skill-card reveal" style="--delay: 0.2s">
+        <div class="skill-icon">🛠️</div>
+        <h3>Tools</h3>
+        <p>Git, GitHub, VS Code, Canva</p>
+
+      </div>
+      <div class="skill-card reveal" style="--delay: 0.3s">
+        <div class="skill-icon">🎓</div>
+        <h3>Concepts</h3>
+        <p>OOPS, DSA Basics, DBMS Basics</p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects" id="projects">
+    <div class="section-header reveal">
+      <span class="section-label">03 — Projects</span>
+      <h2 class="section-title">Things I've <span class="gradient-text">Built</span></h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal" style="--delay: 0s">
+        <div class="project-number">01</div>
+        <h3>📊 VisualDSA</h3>
+        <p class="project-subtitle">Data Structures Visualizer</p>
+        <p>An interactive web visualizer demonstrating Linked Lists, Stack, Queue, and BST with dynamic animations to help understand core DSA concepts.</p>
+        <p class="tech-stack">HTML • CSS • JavaScript</p>
+        <div class="project-links">
+          <a href="https://disharipaul.github.io/visualDSA/" target="_blank" class="project-link">
+            Live Demo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--delay: 0.1s">
+        <div class="project-number">02</div>
+        <h3>⏱️ TimerX</h3>
+        <p class="project-subtitle">Stopwatch Application</p>
+        <p>A responsive stopwatch with start, pause, resume, reset, and lap tracking along with light/dark mode for an improved user experience.</p>
+        <p class="tech-stack">HTML • CSS • JavaScript</p>
+        <div class="project-links">
+          <a href="https://disharipaul.github.io/timerX-stopwatch/" target="_blank" class="project-link">
+            Live Demo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--delay: 0.2s">
+        <div class="project-number">03</div>
+        <h3>🧮 Calque</h3>
+        <p class="project-subtitle">Interactive Calculator</p>
+        <p>A multi-mode calculator supporting basic and scientific operations with glassmorphism UI, sound effects, theme toggle, and calculation history.</p>
+        <p class="tech-stack">HTML • CSS • JavaScript</p>
+        <div class="project-links">
+          <a href="https://disharipaul.github.io/calque-calculator/" target="_blank" class="project-link">
+            Live Demo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--delay: 0.3s">
+        <div class="project-number">04</div>
+        <h3>📝 Planr</h3>
+        <p class="project-subtitle">To-Do Web App</p>
+        <p>A notebook-style task management web app with real-time date/time, task completion tracking, strike-off functionality, and light/dark mode.</p>
+        <p class="tech-stack">HTML • CSS • JavaScript</p>
+        <div class="project-links">
+          <a href="https://disharipaul.github.io/planr-todo-web/" target="_blank" class="project-link">
+            Live Demo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--delay: 0.4s">
+        <div class="project-number">05</div>
+        <h3>🎮 The Grid-Game</h3>
+        <p class="project-subtitle">Tic-Tac-Toe</p>
+        <p>A browser-based Tic-Tac-Toe game supporting Player vs Player and Player vs Computer modes with responsive UI and interactive gameplay.</p>
+        <p class="tech-stack">HTML • CSS • JavaScript</p>
+        <div class="project-links">
+          <a href="https://disharipaul.github.io/the-grid-game/" target="_blank" class="project-link">
+            Live Demo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--delay: 0.5s">
+        <div class="project-number">06</div>
+        <h3>🗂️ Data Labeling Tool</h3>
+        <p class="project-subtitle">ML Dataset Labeler</p>
+        <p>A simple tool to label images for basic machine learning datasets with an intuitive interface for efficient data annotation.</p>
+        <p class="tech-stack">HTML • CSS • JavaScript</p>
+        <div class="project-links">
+          <a href="#" class="project-link">
+            Coming Soon
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact">
+    <div class="section-header reveal">
+      <span class="section-label">04 — Contact</span>
+      <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      <p class="contact-subtitle">Feel free to reach out for internships, collaborations, or just to say hi!</p>
+    </div>
+    <div class="contact-grid">
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dishari.diya06@gmail.com" target="_blank" class="contact-card reveal" style="--delay: 0s">
+        <div class="contact-icon">📧</div>
+        <h3>Email</h3>
+        <p>dishari.diya06@gmail.com</p>
+      </a>
+      <a href="https://github.com/DishariPaul" target="_blank" class="contact-card reveal" style="--delay: 0.1s">
+        <div class="contact-icon">🐱</div>
+        <h3>GitHub</h3>
+        <p>github.com/DishariPaul</p>
+      </a>
+      <a href="https://www.linkedin.com/in/dishari11/" target="_blank" class="contact-card reveal" style="--delay: 0.2s">
+        <div class="contact-icon">🔗</div>
+        <h3>LinkedIn</h3>
+        <p>linkedin.com/in/dishari11</p>
+      </a>
+    </div>
+  </section>
+
+
+  <script src="index.js"></script>
+</body>
+</html>
