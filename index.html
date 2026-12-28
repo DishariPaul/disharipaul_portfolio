@@ -3,270 +3,388 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dishari Paul — Portfolio</title>
-  <meta name="description" content="Portfolio of Dishari Paul — Computer Science student, aspiring web developer, and creative coder.">
-  <link rel="stylesheet" href="style.css">
+  <title>Dishari Paul — Computer Science Engineer | Full Stack & AI</title>
+  <meta name="description" content="The Dishari Post — Portfolio of Dishari Paul, CSE undergraduate building full-stack web applications and exploring AI.">
+  <meta property="og:title" content="Dishari Paul — The Dishari Post">
+  <meta property="og:description" content="A newspaper-style portfolio by Dishari Paul — CSE undergraduate, full-stack developer, AI explorer.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- Particle canvas background -->
-  <canvas id="particles"></canvas>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-logo">
-      <a href="#home"><img src="./logo_new.png" alt="Dishari Logo"></a>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#home" class="nav-link active">Home</a></li>
-      <li><a href="#about" class="nav-link">About</a></li>
-      <li><a href="#skills" class="nav-link">Skills</a></li>
-      <li><a href="#projects" class="nav-link">Projects</a></li>
-      <li><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
-  </nav>
+  <!-- ===== MASTHEAD ===== -->
+  <header class="masthead" id="masthead">
+    <div class="masthead-inner">
+      <div class="rule rule-thick"></div>
 
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero" id="home">
-    <div class="hero-content reveal">
-      <p class="hero-greeting">Hello, I'm</p>
-      <h1 class="hero-name">
-        <span class="gradient-text">Dishari Paul</span>
-      </h1>
-      <p class="hero-tagline">Computer Science Student &amp; Aspiring Web Developer</p>
-      <p class="hero-description">I build clean, simple, and responsive web projects while learning modern technologies step by step.</p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">
-          <span>View My Work</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      <div class="masthead-top">
+        <span class="masthead-tag">TECH · PROJECTS · IDEAS · EXPERIMENTS</span>
       </div>
-    </div>
-    <div class="hero-visual">
-      <div class="orbit-ring ring-1"></div>
-      <div class="orbit-ring ring-2"></div>
-      <div class="orbit-ring ring-3"></div>
-      <div class="hero-glow"></div>
-    </div>
 
-  </section>
+      <h1 class="masthead-title" id="masthead-title">THE DISHARI POST</h1>
 
-  <!-- ===== ABOUT SECTION ===== -->
-  <section class="about" id="about">
-    <div class="section-header reveal">
-      <span class="section-label">01 — About</span>
-      <h2 class="section-title">Who is <span class="gradient-text">Dishari</span>?</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>I'm a third-year Computer Science Engineering student with a growing interest in web development and software engineering. I enjoy building simple, user-friendly web projects and learning new technologies.</p>
-        <p>Currently, I'm learning HTML, CSS, JavaScript, Python, and C++, and I believe in learning by doing — through hands-on projects.</p>
-        <div class="about-tags">
-          <span class="tag">🎓 3rd Year CSE</span>
-          <span class="tag">💻 Web Developer</span>
-          <span class="tag">🚀 Internship Seeker</span>
-        </div>
+      <div class="masthead-meta">
+        <span class="masthead-date" id="masthead-date"></span>
+        <span class="masthead-dot">·</span>
+        <span>Vol. 05 · Issue 01</span>
+        <span class="masthead-dot">·</span>
+        <span>Chennai, India</span>
       </div>
-      <div class="about-stats reveal">
-        <div class="stat-card">
-          <h3 class="stat-number" data-count="6">0</h3>
-          <p class="stat-label">Projects Built</p>
-        </div>
-        <div class="stat-card">
-          <h3 class="stat-number" data-count="5">0</h3>
-          <p class="stat-label">Technologies</p>
-        </div>
-        <div class="stat-card">
-          <h3 class="stat-number" data-count="2">0</h3>
-          <p class="stat-label">Years Learning</p>
-        </div>
+
+      <div class="rule rule-thick"></div>
+
+      <!-- Navigation -->
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="#front-page" class="nav-link">HOME</a></li>
+          <li><a href="#stories" class="nav-link">WORK</a></li>
+          <li><a href="#credentials" class="nav-link">CREDENTIALS</a></li>
+          <li><a href="#editors-note" class="nav-link">ABOUT</a></li>
+          <li><a href="assets/DishariPaul_CV_withimg.pdf" target="_blank" rel="noopener" class="nav-link nav-resume">RESUME ↗</a></li>
+          <li><a href="#contact" class="nav-link">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <div class="rule"></div>
+    </div>
+  </header>
+
+  <!-- ===== BREAKING NEWS TICKER ===== -->
+  <div class="ticker" id="ticker" aria-live="polite" role="marquee">
+    <div class="ticker-inner">
+      <span class="ticker-badge">BREAKING</span>
+      <div class="ticker-content" id="ticker-content">
+        <!-- Rendered by JS -->
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- ===== SKILLS SECTION ===== -->
-  <section class="skills" id="skills">
-    <div class="section-header reveal">
-      <span class="section-label">02 — Skills</span>
-      <h2 class="section-title">My <span class="gradient-text">Toolkit</span></h2>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card reveal" style="--delay: 0s">
-        <div class="skill-icon">💻</div>
-        <h3>Programming</h3>
-        <p>C, C++, Python</p>
-
-      </div>
-      <div class="skill-card reveal" style="--delay: 0.1s">
-        <div class="skill-icon">🌐</div>
-        <h3>Web Development</h3>
-        <p>HTML, CSS, JavaScript, React, Node.js</p>
-
-      </div>
-      <div class="skill-card reveal" style="--delay: 0.2s">
-        <div class="skill-icon">🛠️</div>
-        <h3>Tools</h3>
-        <p>Git, GitHub, VS Code, Canva</p>
-
-      </div>
-      <div class="skill-card reveal" style="--delay: 0.3s">
-        <div class="skill-icon">🎓</div>
-        <h3>Concepts</h3>
-        <p>OOPS, DSA, DBMS - MySQL, SQLite, MSSQL</p>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS SECTION ===== -->
-  <section class="projects" id="projects">
-    <div class="section-header reveal">
-      <span class="section-label">03 — Projects</span>
-      <h2 class="section-title">Things I've <span class="gradient-text">Built</span></h2>
-    </div>
-    <div class="projects-grid">
-      <div class="project-card reveal" style="--delay: 0s">
-        <div class="project-number">01</div>
-        <h3>📊 VisualDSA</h3>
-        <p class="project-subtitle">Data Structures Visualizer</p>
-        <p>An interactive web visualizer demonstrating Linked Lists, Stack, Queue, and BST with dynamic animations to help understand core DSA concepts.</p>
-        <p class="tech-stack">HTML • CSS • JavaScript</p>
-        <div class="project-links">
-          <a href="https://disharipaul.github.io/visualDSA/" target="_blank" class="project-link">
-            Live Demo
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </a>
+  <!-- ===== FRONT PAGE (HERO) ===== -->
+  <section class="front-page" id="front-page">
+    <div class="front-page-inner">
+      <div class="fp-main reveal">
+        <h2 class="fp-headline">CSE Student Builds Things<br>That Actually Work.</h2>
+        <div class="fp-lead">
+          <p class="fp-dropcap">Dishari Paul is a fifth-semester Computer Science Engineering undergraduate at SRM University, focused on full-stack development and AI. She builds practical web applications from interface to backend, with a growing interest in intelligent and agentic systems.</p>
+          <p>Her work spans finance trackers with full authentication, image annotation tools for machine learning, multi-module productivity platforms, and more — each project built to solve a real problem, not just to practice syntax.</p>
+        </div>
+        <div class="fp-actions">
+          <a href="#stories" class="fp-action">READ MY WORK →</a>
+          <a href="assets/Dishari_Paul_Resume.pdf" target="_blank" rel="noopener" class="fp-action">DOWNLOAD RESUME →</a>
+        </div>
+        <div class="fp-social">
+          <a href="https://github.com/DishariPaul" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/dishari11/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:disharipaul.dev@gmail.com">Email</a>
         </div>
       </div>
-      <div class="project-card reveal" style="--delay: 0.1s">
-        <div class="project-number">02</div>
-        <h3>⏱️ TimerX</h3>
-        <p class="project-subtitle">Stopwatch Application</p>
-        <p>A responsive stopwatch with start, pause, resume, reset, and lap tracking along with light/dark mode for an improved user experience.</p>
-        <p class="tech-stack">HTML • CSS • JavaScript</p>
-        <div class="project-links">
-          <a href="https://disharipaul.github.io/timerX-stopwatch/" target="_blank" class="project-link">
-            Live Demo
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="project-card reveal" style="--delay: 0.2s">
-        <div class="project-number">03</div>
-        <h3>🧮 Calque</h3>
-        <p class="project-subtitle">Interactive Calculator</p>
-        <p>A multi-mode calculator supporting basic and scientific operations with glassmorphism UI, sound effects, theme toggle, and calculation history.</p>
-        <p class="tech-stack">HTML • CSS • JavaScript</p>
-        <div class="project-links">
-          <a href="https://disharipaul.github.io/calque-calculator/" target="_blank" class="project-link">
-            Live Demo
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="project-card reveal" style="--delay: 0.3s">
-        <div class="project-number">04</div>
-        <h3>📝 Planr</h3>
-        <p class="project-subtitle">To-Do Web App</p>
-        <p>A notebook-style task management web app with real-time date/time, task completion tracking, strike-off functionality, and light/dark mode.</p>
-        <p class="tech-stack">HTML • CSS • JavaScript</p>
-        <div class="project-links">
-          <a href="https://disharipaul.github.io/planr-todo-web/" target="_blank" class="project-link">
-            Live Demo
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="project-card reveal" style="--delay: 0.4s">
-        <div class="project-number">05</div>
-        <h3>🎮 The Grid-Game</h3>
-        <p class="project-subtitle">Tic-Tac-Toe</p>
-        <p>A browser-based Tic-Tac-Toe game supporting Player vs Player and Player vs Computer modes with responsive UI and interactive gameplay.</p>
-        <p class="tech-stack">HTML • CSS • JavaScript</p>
-        <div class="project-links">
-          <a href="https://disharipaul.github.io/the-grid-game/" target="_blank" class="project-link">
-            Live Demo
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="project-card reveal" style="--delay: 0.5s">
-        <div class="project-number">06</div>
-        <h3>🗂️ Data Labeling Tool</h3>
-        <p class="project-subtitle">ML Dataset Labeler</p>
-        <p>A simple tool to label images for basic machine learning datasets with an intuitive interface for efficient data annotation.</p>
-        <p class="tech-stack">HTML • CSS • JavaScript</p>
-        <div class="project-links">
-          <a href="https://disharipaul.github.io/labelo-image-annotation-tool/" target="_blank" class="project-link">
-            Live Demo
-          </a>
-        </div>
-      </div>
-      <div class="project-card reveal" style="--delay: 0.5s">
-          <div class="project-number">07</div>
-          <h3>💰 Penny</h3>
-          <p class="project-subtitle">Personal Finance Tracker</p>
-          <p>
-            A full-stack personal finance tracker with secure authentication,
-            interactive analytics, expense tracking, PDF report export, dark mode,
-            responsive design, and real-time financial insights.
-          </p>
-          <p class="tech-stack">
-            Node.js • Express.js • SQLite • HTML • CSS • JavaScript • Chart.js • jsPDF
-          </p>
-          <div class="project-links">
-            <a href="https://penny-finance-tracker.onrender.com/" target="_blank" class="project-link">
-              Live Demo
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="7" y1="17" x2="17" y2="7"/>
-                <polyline points="7 7 17 7 17 17"/>
-              </svg>
-            </a>
-            <a href="https://github.com/DishariPaul/penny-finance-tracker" target="_blank" class="project-link">
-              GitHub
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="7" y1="17" x2="17" y2="7"/>
-                <polyline points="7 7 17 7 17 17"/>
-              </svg>
-            </a>
+      <aside class="fp-sidebar reveal">
+        <div class="fp-sidebar-box">
+          <h3 class="sidebar-label">THIS WEEK</h3>
+          <div class="sidebar-item">
+            <span class="sidebar-key">BUILDING</span>
+            <p>Full-stack applications + AI experiments</p>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-key">LEARNING</span>
+            <p>DSA · Software Engineering · Agentic AI</p>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-key">EXPLORING</span>
+            <p>Product design & scalable backends</p>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-key">LOOKING FOR</span>
+            <p>SWE / Full-Stack opportunities</p>
           </div>
         </div>
+
+        <!-- Cartoon: Coffee cup with steam -->
+        <div class="cartoon cartoon-coffee" aria-hidden="true" title="A tiny cup of coffee">
+          <svg width="40" height="50" viewBox="0 0 40 50" fill="none" stroke="#181818" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Cup -->
+            <rect x="6" y="22" width="22" height="18" rx="2"/>
+            <path d="M28 26 C34 26, 36 30, 34 34 C32 38, 28 38, 28 38"/>
+            <!-- Steam -->
+            <path class="steam steam-1" d="M13 20 C13 16, 16 16, 16 12" opacity="0.4"/>
+            <path class="steam steam-2" d="M19 18 C19 14, 22 14, 22 10" opacity="0.3"/>
+            <path class="steam steam-3" d="M25 20 C25 16, 22 16, 22 12" opacity="0.4"/>
+            <!-- Saucer -->
+            <ellipse cx="17" cy="42" rx="15" ry="3"/>
+          </svg>
+        </div>
+      </aside>
     </div>
   </section>
 
-  <!-- ===== CONTACT SECTION ===== -->
+  <div class="section-inner"><div class="rule"></div></div>
+
+  <!-- ===== FEATURED STORIES (PROJECTS) ===== -->
+  <section class="stories" id="stories">
+    <div class="section-inner">
+      <header class="section-header reveal">
+        <h2 class="section-title">Featured Stories</h2>
+        <p class="section-subtitle">A selection of applications, tools, and experiments.</p>
+      </header>
+
+      <div id="projects-container">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+      <!-- Other Experiments = Classifieds -->
+      <div class="experiments reveal">
+        <h3 class="experiments-heading">CLASSIFIEDS · SMALL EXPERIMENTS</h3>
+        <div class="experiments-list" id="experiments-list">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-inner"><div class="rule"></div></div>
+
+  <!-- ===== TECHNICAL DESK (SKILLS) ===== -->
+  <section class="technical-desk" id="technical-desk">
+    <div class="section-inner">
+      <header class="section-header reveal">
+        <h2 class="section-title">Technical Desk</h2>
+      </header>
+      <div class="skills-grid reveal">
+        <div class="skill-group">
+          <h3 class="skill-label">LANGUAGES</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>Java</span><span>JavaScript</span><span>C++</span><span>C</span><span>SQL</span><span>TypeScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-label">FRONTEND</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-label">BACKEND</h3>
+          <div class="skill-tags">
+            <span>Node.js</span><span>Express.js</span><span>Flask</span><span>REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-label">DATABASES</h3>
+          <div class="skill-tags">
+            <span>Microsoft SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>MongoDB</span><span>Firebase / Firestore</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-label">TOOLS</h3>
+          <div class="skill-tags">
+            <span>Git</span><span>GitHub</span><span>SSMS</span><span>JWT</span><span>bcrypt</span><span>VS Code</span><span>Postman</span><span>Vite</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-label">CORE CS</h3>
+          <div class="skill-tags">
+            <span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-label">AI / ML</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>Machine Learning</span><span>LLM APIs</span><span>Google Gemini</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cartoon: Tiny bug that hides on hover -->
+      <div class="cartoon cartoon-bug" aria-hidden="true" title="A tiny bug">
+        <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="#181818" stroke-width="1" stroke-linecap="round">
+          <ellipse cx="12" cy="8" rx="6" ry="4"/>
+          <line x1="7" y1="6" x2="4" y2="3"/>
+          <line x1="17" y1="6" x2="20" y2="3"/>
+          <line x1="6" y1="8" x2="3" y2="8"/>
+          <line x1="18" y1="8" x2="21" y2="8"/>
+          <line x1="7" y1="10" x2="4" y2="13"/>
+          <line x1="17" y1="10" x2="20" y2="13"/>
+          <circle cx="10" cy="7" r="0.8" fill="#181818"/>
+          <circle cx="14" cy="7" r="0.8" fill="#181818"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-inner"><div class="rule"></div></div>
+
+  <!-- ===== CREDENTIALS ===== -->
+  <section class="credentials" id="credentials">
+    <div class="section-inner">
+      <header class="section-header reveal">
+        <h2 class="section-title">The Credentials Desk</h2>
+      </header>
+
+      <div class="carousel-wrapper reveal">
+        <div class="carousel" id="cert-carousel" role="region" aria-label="Certifications carousel" tabindex="0">
+          <div class="carousel-track" id="cert-track">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn carousel-prev" id="cert-prev" aria-label="Previous" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots" id="cert-dots" role="tablist"></div>
+          <button class="carousel-btn carousel-next" id="cert-next" aria-label="Next">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Internships -->
+      <div class="education reveal">
+        <h3 class="subsection-heading">INTERNSHIPS</h3>
+        <div class="education-entry">
+          <h4>9M — Software Development Intern</h4>
+          <p class="edu-meta">June 2026 – July 2026 · Offline</p>
+          <p class="edu-degree">Contributed to a clinic management and EMR application using TypeScript, Node.js, Express.js and Microsoft SQL Server.</p>
+        </div>
+        <div class="education-entry">
+          <h4>InAmigos Foundation — Web Development Intern</h4>
+          <p class="edu-meta">May 2026 – June 2026 · Remote · <a href="assets/certs/inamigos-internship.pdf" target="_blank" rel="noopener">Certificate ↗</a></p>
+          <p class="edu-degree">Worked on a website redesign, improving layout, responsiveness and UI components.</p>
+        </div>
+        <div class="education-entry">
+          <h4>SkillCraft Technology — Web Development Intern</h4>
+          <p class="edu-meta">December 2025 · Remote · <a href="assets/certs/skillcraft-internship.pdf" target="_blank" rel="noopener">Certificate ↗</a> · <a href="assets/certs/skillcraft-recommendation.pdf" target="_blank" rel="noopener">Recommendation letter ↗</a></p>
+          <p class="edu-degree">Built responsive web interfaces and interactive frontend components with HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="education reveal">
+        <h3 class="subsection-heading">EDUCATION</h3>
+        <div class="education-entry">
+          <h4>SRM Institute of Science and Technology</h4>
+          <p class="edu-degree">B.Tech — Computer Science & Engineering</p>
+          <p class="edu-meta">2024 – 2028 · 5th Semester · CGPA 9.72 / 10 (through Sem 4)</p>
+          <p class="edu-coursework"><span class="label">Relevant Coursework:</span> DSA · OOP · DBMS · Operating Systems · Computer Networks · Machine Learning</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-inner"><div class="rule"></div></div>
+
+  <!-- ===== EDITOR'S NOTE (ABOUT) ===== -->
+  <section class="editors-note" id="editors-note">
+    <div class="section-inner">
+      <header class="section-header reveal">
+        <h2 class="section-title">Editor's Note</h2>
+      </header>
+      <div class="editors-content reveal">
+        <p class="dropcap">I'm Dishari, a Computer Science Engineering student who finds genuine satisfaction in turning ideas into working software. My focus is on full-stack web development — building applications that work well end-to-end, from interface design to database architecture.</p>
+        <p>More recently, I've been exploring AI and large language model integrations, building tools that combine traditional web development with intelligent features. I approach projects with a product mindset: understanding the problem first, then writing code that's clean, maintainable, and actually useful.</p>
+        <p>I care about good design, clear information architecture, and building things that respect the user's time. Outside of code, I enjoy drawing, reading, and occasionally overthinking the design of everyday things.</p>
+      </div>
+
+      <!-- Cartoon: Developer at laptop -->
+      <div class="cartoon cartoon-dev" aria-hidden="true" title="A developer at work">
+        <svg width="50" height="45" viewBox="0 0 50 45" fill="none" stroke="#181818" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Desk -->
+          <line x1="5" y1="38" x2="45" y2="38"/>
+          <!-- Laptop base -->
+          <rect x="14" y="32" width="22" height="6" rx="1"/>
+          <!-- Laptop screen -->
+          <rect x="16" y="20" width="18" height="12" rx="1"/>
+          <!-- Screen content (code lines) -->
+          <line x1="19" y1="24" x2="27" y2="24" stroke-width="0.8" opacity="0.5"/>
+          <line x1="19" y1="27" x2="31" y2="27" stroke-width="0.8" opacity="0.5"/>
+          <line x1="19" y1="30" x2="24" y2="30" stroke-width="0.8" opacity="0.5"/>
+          <!-- Person (head) -->
+          <circle cx="25" cy="12" r="5"/>
+          <!-- Person (body hint) -->
+          <path d="M20 17 C20 20, 25 22, 30 17" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-inner"><div class="rule"></div></div>
+
+  <!-- ===== CLASSIFIEDS (CURRENTLY/LOOKING FOR) ===== -->
+  <section class="classifieds" id="classifieds">
+    <div class="section-inner">
+      <header class="section-header reveal">
+        <h2 class="section-title">Classifieds</h2>
+      </header>
+      <div class="classifieds-grid reveal">
+        <div class="classified-ad">
+          <h3 class="classified-label">LOOKING FOR</h3>
+          <p>Software engineering / full-stack development opportunities. Open to internships and entry-level roles.</p>
+        </div>
+        <div class="classified-ad">
+          <h3 class="classified-label">CURRENTLY LEARNING</h3>
+          <p>DSA · Agentic AI · Software Engineering · System Design fundamentals</p>
+        </div>
+        <div class="classified-ad">
+          <h3 class="classified-label">OPEN TO</h3>
+          <p>Interesting projects and collaborations. If you're building something useful, let's talk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-inner"><div class="rule"></div></div>
+
+  <!-- ===== CONTACT ===== -->
   <section class="contact" id="contact">
-    <div class="section-header reveal">
-      <span class="section-label">04 — Contact</span>
-      <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
-      <p class="contact-subtitle">Feel free to reach out for internships, collaborations, or just to say hi!</p>
-    </div>
-    <div class="contact-grid">
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dishari.diya06@gmail.com" target="_blank" class="contact-card reveal" style="--delay: 0s">
-        <div class="contact-icon">📧</div>
-        <h3>Email</h3>
-        <p>dishari.diya06@gmail.com</p>
-      </a>
-      <a href="https://github.com/DishariPaul" target="_blank" class="contact-card reveal" style="--delay: 0.1s">
-        <div class="contact-icon">🐱</div>
-        <h3>GitHub</h3>
-        <p>github.com/DishariPaul</p>
-      </a>
-      <a href="https://www.linkedin.com/in/dishari11/" target="_blank" class="contact-card reveal" style="--delay: 0.2s">
-        <div class="contact-icon">🔗</div>
-        <h3>LinkedIn</h3>
-        <p>linkedin.com/in/dishari11</p>
-      </a>
+    <div class="section-inner">
+      <div class="contact-content reveal">
+        <h2 class="contact-headline">Letters to the Editor</h2>
+        <p class="contact-text">Open to internships, collaborations, and interesting conversations.</p>
+        <a href="mailto:disharipaul.dev@gmail.com" class="contact-cta">Say hello →</a>
+        <div class="contact-links">
+          <a href="mailto:disharipaul.dev@gmail.com">disharipaul.dev@gmail.com</a>
+          <a href="https://github.com/DishariPaul" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/dishari11/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="rule rule-thick"></div>
+      <p class="footer-brand">THE DISHARI POST</p>
+      <p class="footer-note">Independent publication by Dishari Paul.</p>
+      <p class="footer-copy">© 2026</p>
+      <div class="footer-links">
+        <a href="https://github.com/DishariPaul" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/dishari11/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:disharipaul.dev@gmail.com">Email</a>
+      </div>
+      <p class="footer-end">— END OF EDITION —</p>
+      <p class="footer-thanks">Thanks for reading.</p>
+    </div>
+  </footer>
+
+  <!-- ===== EASTER EGG POPUP ===== -->
+  <div class="easter-egg-popup" id="easter-egg" role="dialog" aria-hidden="true">
+    <div class="easter-egg-content">
+      <h3>EXTRA EDITION</h3>
+      <p>You found the secret page.</p>
+      <p class="easter-egg-small">Not much here — just proof that you're the curious type. That's a good thing.</p>
+      <button class="easter-egg-close" id="easter-egg-close">Close ×</button>
+    </div>
+  </div>
 
   <script src="index.js"></script>
 </body>
